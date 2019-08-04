@@ -5,4 +5,3 @@
 2. codigo classroom del curso
 p6fpjrl
 
-3. video: https://www.youtube.com/watch?v=WAArz_WiTDY
